@@ -1,1 +1,35 @@
 ![Intro](https://github.com/idomknow/idomknow/blob/ff35cbaafbbbe721a747a83da18ff5cf31f85f8d/DOMINIK%20EGBERT%20(2).png)
+<div align="center">
+  <br/>
+  <h2><i>Welcome to My Archives!</i></h2>
+
+  
+    
+### `ABOUT ME`
+
+<p align="center">
+    Hey there! My name's Dominik, I'm a second-year AI and Data Science undergraduate student who's still exploring this certain avenue (& getting lost often, but we'll not talk about that)
+    - As of now, I specialize in Python, C++, MySQL, & Java (planning to explore other languages as well) and am obsessed with creating user-friendly solutions to niche problems. Also, I've been shortlisted for SIH and YIP hackathons and plan to continue doing so; I can get properly funded for some of my projects :)
+</p>
+
+### `TECH $TACK`
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TYPESCRIPT-0A0A0A?style=for-the-badge&logo=typescript&logoColor=D90429" />
+  <img src="https://img.shields.io/badge/PYTHON-0A0A0A?style=for-the-badge&logo=python&logoColor=F5F5F5" />
+  <img src="https://img.shields.io/badge/JAVA-0A0A0A?style=for-the-badge&logo=openjdk&logoColor=D90429" />
+  <img src="https://img.shields.io/badge/MYSQL-0A0A0A?style=for-the-badge&logo=mysql&logoColor=8D99AE" />
+  <img src="https://img.shields.io/badge/C%2B%2B-0A0A0A?style=for-the-badge&logo=cplusplus&logoColor=F5F5F5" />
+</p>
+<br/>
+  <table>
+    <tr>
+      <td align="left" width="520">
+        <b><code>01</code>   <a href="[LINK](https://github.com/idomknow/Guess-That-)">Guess That!</a></b> <i>(feat. Python)</i><br/>
+        <sub>A guessing game where you guess movies, celebs, and songs based off hints</sub>
+      </td>
+      <td align="right"><code>06:28</code></td>
+    </tr>
+  </table>
+  <br/>
+</div>
