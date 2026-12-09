@@ -31,7 +31,8 @@
     </tr>
   </table>
   <br/>
-  <img src="./Slayyyter_-_Worst_Girl_in_America_logo 2.svg" width=20" alt="WGIA" /> 
-  <img src="./Slayyyter_-_Worst_Girl_in_America_logo 2.svg" width=20" alt="WGIA" />
-  <img src="./Slayyyter_-_Worst_Girl_in_America_logo 2.svg" width=20" alt="WGIA" />
+<a href="https://open.spotify.com/track/0rLtUuQgwIlw6vv2eqHKdt?si=21645a3e38c74f88">
+  <img src="./spcode-0rLtUuQgwIlw6vv2eqHKdt.png" alt="Song Cover" width="160" />
+</a>
+  <img src="./Slayyyter_-_Worst_Girl_in_America_logo 2.svg" width=32" alt="WGIA" />
 </div>
