@@ -1,9 +1,9 @@
-
 <div align="center">
-  <br/><br/>
-  <img src="./WELCOME TO MY ARCHIVES!.svg" width="520" alt="Welcome to my archives!" />
   <br/>
-  <br/> 
+  <img src="./WELCOME TO MY ARCHIVES!.svg" width="520" alt="Welcome to my archives!" />
+  <br/><br/>
+  <img src="./Slayyyter_-_Worst_Girl_in_America_logo 2.svg" width=60" alt="WGIA" />
+  <br/><br/>
 <img src="./about me (2).svg" width="140" alt="ABOUT ME" />
 <p align="center">
     Hey there! My name's Dominik, I'm a second-year AI and Data Science undergraduate student who's still exploring this certain avenue (& getting lost often, but we'll not talk about that)
