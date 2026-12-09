@@ -25,7 +25,7 @@
   <table>
     <tr>
       <td align="left" width="520">
-        <b><code>01</code>   <a href="[LINK](https://github.com/idomknow/Guess-That-)">Guess That!</a></b> <i>(feat. Python)</i><br/>
+        <b><code>01</code>   <a href="[LINK](https://github.com/idomknow/Guess-That-)">Guess That!</a></b><br/>
         <sub>A guessing game where you guess movies, celebs, and songs based off hints</sub>
       </td>
       <td align="right"><code>06:28</code></td>
