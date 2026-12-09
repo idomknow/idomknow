@@ -1,4 +1,4 @@
-![Intro](https://github.com/idomknow/idomknow/blob/ff35cbaafbbbe721a747a83da18ff5cf31f85f8d/DOMINIK%20EGBERT%20(2).png)
+![Intro](https://github.com/idomknow/idomknow/blob/904f8924881aa3b885b887c1b944fa76c82e8cea/DOMINIK%20EGBERT%20(2)%20(1).png)
 <div align="center">
   <img src="./WELCOME TO MY ARCHIVES!.svg" width="520" alt="Welcome to my archives!" />
   <br/>
@@ -12,7 +12,7 @@
     Hey there! My name's Dominik, I'm a second-year AI and Data Science undergraduate student who's still exploring this certain avenue (& getting lost often, but we'll not talk about that)
     - As of now, I specialize in Python, C++, MySQL, & Java (planning to explore other languages as well) and am obsessed with creating user-friendly solutions to niche problems. Also, I've been shortlisted for SIH and YIP hackathons and plan to continue doing so; I can get properly funded for some of my projects :)
 </p>
-
+<br/>
 <img src="./TECH $TACK.svg" width="150" alt="TECH $TACK" />
 
 <p align="center">
@@ -23,6 +23,7 @@
   <img src="https://img.shields.io/badge/C%2B%2B-0A0A0A?style=for-the-badge&logo=cplusplus&logoColor=F5F5F5" />
 </p>
 <br/>
+<img src="./PROJECT WORK$.svg" width="200" alt="PROJECTS" />
   <table>
     <tr>
       <td align="left" width="520">
