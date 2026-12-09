@@ -1,7 +1,7 @@
 ![Intro](https://github.com/idomknow/idomknow/blob/ff35cbaafbbbe721a747a83da18ff5cf31f85f8d/DOMINIK%20EGBERT%20(2).png)
 <div align="center">
   <br/>
-  <h2><i>Welcome to My Archives!</i></h2>
+  <img src="./WELCOME TO MY ARCHIVES!.svg" width="520" alt="Welcome to my archives!" />
 
   
     
