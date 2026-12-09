@@ -2,11 +2,12 @@
   <br/>
   <img src="./WELCOME TO MY ARCHIVES!.svg" width="520" alt="Welcome to my archives!" />
   <br/><br/>
-  <img src="./Slayyyter_-_Worst_Girl_in_America_logo 2.svg" width=60" alt="WGIA" />
+  <img src="./Slayyyter_-_Worst_Girl_in_America_logo 2.svg" width=80" alt="WGIA" />
   <br/><br/>
 <img src="./about me (2).svg" width="140" alt="ABOUT ME" />
 <p align="center">
-    Hey there! My name's Dominik, I'm a second-year AI and Data Science undergraduate student who's still exploring this certain avenue (& getting lost often, but we'll not talk about that)
+    
+  Hey there! My name's Dominik, I'm a second-year AI and Data Science undergraduate student who's still exploring this certain avenue (& getting lost often, but we'll not talk about that)
     - As of now, I specialize in Python, C++, MySQL, & Java (planning to explore other languages as well) and am obsessed with creating user-friendly solutions to niche problems. Also, I've been shortlisted for SIH and YIP hackathons and plan to continue doing so; I can get properly funded for some of my projects :)
 </p>
 <br/>
