@@ -1,1 +1,1 @@
-![Intro](https://github.com/idomknow/idomknow/blob/47ea1d5cc5bdff6db07f694c1c45388471282f1c/DOMINIK%20EGBERT%20(1).png)
+![Intro](https://github.com/idomknow/idomknow/blob/ff35cbaafbbbe721a747a83da18ff5cf31f85f8d/DOMINIK%20EGBERT%20(2).png)
