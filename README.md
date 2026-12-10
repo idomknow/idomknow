@@ -7,8 +7,8 @@
 <img src="./about me (2).svg" width="140" alt="ABOUT ME" />
 <p align="center">
     
-  Hey there! My name's Dominik, I'm a second-year AI and Data Science undergraduate student who's still exploring this certain avenue (& getting lost often, but we'll not talk about that)
-    - As of now, I specialize in Python, C++, MySQL, & Java (planning to explore other languages as well) and am obsessed with creating user-friendly solutions to niche problems. Also, I've been shortlisted for SIH and YIP hackathons and plan to continue doing so; I can get properly funded for some of my projects :)
+  Hey there! My name's Dominik, I'm a second-year AI and Data Science undergraduate student who's still figuring out everything while exploring this certain avenue (& getting lost often, but let’s not talk about that)
+    - Right now, I specialize in Python, C++, MySQL, & Java (planning to explore other languages as well). I am obsessed with creating user-friendly solutions to niche problems have also been shortlisted for SIH and YIP hackathons and plan to continue doing so :)
 </p>
 <br/>
 <img src="./TECH $TACK.svg" width="150" alt="TECH $TACK" />
